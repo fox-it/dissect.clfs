@@ -25,7 +25,7 @@ classifiers = [
   "Topic :: Utilities",
 ]
 dependencies = [
-    "dissect.cstruct>=4,<5",
+    "dissect.cstruct>=5.0.dev,<6",
 ]
 dynamic = ["version"]
 
@@ -36,7 +36,7 @@ repository = "https://github.com/fox-it/dissect.clfs"
 
 [project.optional-dependencies]
 dev = [
-    "dissect.cstruct>=4.0.dev,<5.0.dev",
+    "dissect.cstruct>=5.0.dev,<6.0.dev",
 ]
 
 [dependency-groups]
